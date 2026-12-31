@@ -1,11 +1,16 @@
-/*BEGIN Xbox One Controller Styling*/
+
+/* BEGIN Xbox One Controller Styling */
+
 .controller.xbox {
-    background: url(https://imgur.com/a/oAVysL7.png);
+    background: url(https://imgur.com/a/oAVysL7.png) no-repeat center;
     height: 630px;
     width: 750px;
-    /*    margin-left: -375px;
-        margin-top: -285px;*/
+    /* margin-left: -375px;
+       margin-top: -285px; */
 }
+
+/* TRIGGERS */
+
 .xbox .triggers {
     width: 446px;
     height: 121px;
@@ -29,6 +34,8 @@
     float: right;
     transform: rotateY(180deg);
 }
+
+/* BUMPERS */
 
 .xbox .bumper {
     width: 170px;
@@ -58,6 +65,9 @@
     -webkit-transform: rotateY(180deg);
     transform: rotateY(180deg);
 }
+
+/* PLAYER INDICATORS */
+
 .xbox .p0 {
     -webkit-transform: rotate(0deg);
     transform: rotate(0deg);
@@ -78,6 +88,8 @@
     transform: rotate(180deg);
 }
 
+/* BACK AND START BUTTONS */
+
 .xbox .arrows {
     position: absolute;
     width: 141px;
@@ -86,14 +98,16 @@
     left: 306px;
 }
 
-.xbox .back, .xbox .start {
+.xbox .back,
+.xbox .start {
     background: url(https://imgur.com/tB8WsOA.png);
     width: 33px;
     height: 33px;
     opacity: 0;
 }
 
-.xbox .back.pressed, .xbox .start.pressed {
+.xbox .back.pressed,
+.xbox .start.pressed {
     opacity: 1;
 }
 
@@ -102,9 +116,11 @@
 }
 
 .xbox .start {
-    background-position: 33px 0px;
+    background-position: 33px 0;
     float: right;
 }
+
+/* ABXY BUTTONS */
 
 .xbox .abxy {
     position: absolute;
@@ -136,7 +152,7 @@
 .xbox .b {
     background-position: -49px 0;
     top: 58px;
-    right: 0px;
+    right: 0;
 }
 
 .xbox .x {
@@ -150,6 +166,8 @@
     left: 55px;
     top: 7px;
 }
+
+/* ANALOG STICKS */
 
 .xbox .sticks {
     position: absolute;
@@ -181,6 +199,8 @@
     left: 288px;
 }
 
+/* D-PAD */
+
 .xbox .dpad {
     position: absolute;
     width: 110px;
@@ -202,7 +222,7 @@
 .xbox .face.up {
     background-position: 34px 0;
     left: 38px;
-    top: 0px;
+    top: 0;
     width: 34px;
     height: 56px;
 }
@@ -230,12 +250,10 @@
     right: 0;
 }
 
+/* HALF CONTROLLER */
+
 .xbox.half {
     margin-top: -315px;
 }
 
-.xbox {
-    background: no-repeat center;
-}
-
-/*END Xbox One Controller Styling*/
+/* END Xbox One Controller Styling */
